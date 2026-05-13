@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>파이썬 퀴즈 탐험대!</title>
+    <!-- 귀여운 폰트 Jua 및 코드용 폰트 Fira Code -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jua&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- 시작 화면 -->
+        <div id="startScreen" class="screen active">
+            <div class="mascot">🐍</div>
+            <h1>파이썬 선택문<br>퀴즈 탐험대</h1>
+            <p>고등학교 1학년 정보 교과서 맞춤 퀴즈!</p>
+            <button id="startBtn" class="primary-btn">퀴즈 시작하기 🚀</button>
+        </div>
+
+        <!-- 퀴즈 진행 화면 -->
+        <div id="quizScreen" class="screen">
+            <div class="progress-header">
+                <span id="progressText">1 / 5 문제</span>
+                <div class="progress-bar">
+                    <div id="progressFill" class="progress-fill"></div>
+                </div>
+            </div>
+            
+            <div class="question-container">
+                <h2 id="questionText">문제 텍스트가 여기에 나옵니다.</h2>
+                <div id="codeSnippet" class="code-snippet hidden">
+                    <pre><code id="codeText"></code></pre>
+                </div>
+            </div>
+
+            <div class="options-container" id="optionsContainer">
+                <!-- 선택지는 자바스크립트에서 동적으로 생성됩니다 -->
+            </div>
+        </div>
+
+        <!-- 결과 화면 -->
+        <div id="resultScreen" class="screen">
+            <div class="mascot">🎉</div>
+            <h1>탐험 완료!</h1>
+            <div class="score-display">
+                <span id="finalScore">0</span> / 5
+            </div>
+            <p id="resultMessage">참 잘했어요!</p>
+            <button id="restartBtn" class="primary-btn">다시 도전하기 🔄</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
